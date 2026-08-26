@@ -18,4 +18,4 @@
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=aman2006singh-oss&show_icons=true&locale=en" alt="aman2006singh-oss" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aman2006singh-oss&" alt="aman2006singh-oss" /></p>
+<p><img align="center" src="[https://github-readme-streak-stats.herokuapp.com/?user=aman2006singh-oss&](https://github.com/aman2006singh-oss)" alt="aman2006singh-oss" /></p>
